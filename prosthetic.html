@@ -1,0 +1,411 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Smart Prosthetic Arm | Amalkrishna</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<main class="detail-page">
+
+    <a href="index.html#projects" class="btn outline">
+        ← Back to Portfolio
+    </a>
+
+    <p class="label">EMBEDDED SYSTEMS / MINI PROJECT</p>
+
+    <h1>Smart Prosthetic Arm with
+        <span>Myoelectric and Bluetooth Voice Control</span>
+    </h1>
+
+    <p>
+        A dual-control assistive robotic hand combining
+        muscle signal processing, wireless communication
+        and embedded systems.
+    </p>
+
+    <div class="tags">
+        <span>EMG</span>
+        <span>Voice Control</span>
+        <span>Arduino</span>
+        <span>Bluetooth</span>
+        <span>3D Printing</span>
+    </div>
+
+    <!-- PROJECT GALLERY -->
+
+    <div class="card">
+
+        <h2>01 / Hardware Prototype</h2>
+
+        <div class="prototype-gallery">
+
+            <figure>
+                <img src="prosthetic-real.jpeg"
+                     alt="Prosthetic arm gripping an object">
+
+                <figcaption>
+                    Object gripping demonstration
+                </figcaption>
+            </figure>
+
+            <figure>
+                <img src="prosthetic-development.jpeg"
+                     alt="Early prosthetic arm assembly">
+
+                <figcaption>
+                    Development-stage hardware assembly
+                </figcaption>
+            </figure>
+
+        </div>
+
+        <p class="photo-caption">
+            Original photographs of our engineering prototype.
+        </p>
+
+    </div>
+
+    <!-- PROJECT OVERVIEW -->
+
+    <div class="card">
+
+        <h2>02 / Project Overview</h2>
+
+        <p>
+            The Smart Prosthetic Arm is an affordable
+            assistive technology prototype designed to
+            reproduce basic human hand movements.
+        </p>
+
+        <p>
+            The system supports two control methods:
+            myoelectric control using muscle signals
+            and voice control using Bluetooth communication.
+        </p>
+
+        <p>
+            An Arduino Nano processes the input signals
+            and controls servo motors connected to a
+            3D-printed mechanical hand.
+        </p>
+
+    </div>
+
+    <!-- PROBLEM STATEMENT -->
+
+    <div class="card">
+
+        <h2>03 / Problem Statement</h2>
+
+        <p>
+            Conventional advanced prosthetic devices
+            can be expensive and inaccessible.
+            This project explores a low-cost alternative
+            using readily available electronic components
+            and 3D-printing technology.
+        </p>
+
+    </div>
+
+    <!-- CONTROL MODES -->
+
+    <h2>04 / Dual-Control Technology</h2>
+
+    <div class="feature-grid">
+
+        <div class="card">
+
+            <p class="label">MODE 01</p>
+
+            <h3>Myoelectric Control</h3>
+
+            <p>
+                Surface EMG electrodes detect electrical
+                activity produced by muscle contraction.
+            </p>
+
+            <p>
+                The Arduino processes the EMG sensor
+                output using threshold-based detection
+                and controls the servo motors.
+            </p>
+
+        </div>
+
+        <div class="card">
+
+            <p class="label">MODE 02</p>
+
+            <h3>Bluetooth Voice Control</h3>
+
+            <p>
+                A smartphone application converts spoken
+                instructions into control commands.
+            </p>
+
+            <p>
+                The HC-05 Bluetooth module transfers
+                these commands to the Arduino Nano,
+                which controls the robotic fingers.
+            </p>
+
+        </div>
+
+    </div>
+
+    <!-- SYSTEM ARCHITECTURE -->
+
+    <div class="card">
+
+        <h2>05 / System Architecture</h2>
+
+        <div class="dual-flow">
+
+            <div>
+
+                <div class="flow-step">
+                    Muscle Activity
+                </div>
+
+                <div class="arrow">↓</div>
+
+                <div class="flow-step">
+                    Surface Electrodes
+                </div>
+
+                <div class="arrow">↓</div>
+
+                <div class="flow-step">
+                    EMG Sensor
+                </div>
+
+            </div>
+
+            <div>
+
+                <div class="flow-step">
+                    Voice Commands
+                </div>
+
+                <div class="arrow">↓</div>
+
+                <div class="flow-step">
+                    Smartphone Application
+                </div>
+
+                <div class="arrow">↓</div>
+
+                <div class="flow-step">
+                    HC-05 Bluetooth
+                </div>
+
+            </div>
+
+        </div>
+
+        <div class="merge-arrows">
+            <span>↘</span>
+            <span>↙</span>
+        </div>
+
+        <div class="flow-step">
+            Arduino Nano
+        </div>
+
+        <div class="arrow">↓</div>
+
+        <div class="flow-step">
+            PWM Control Signals
+        </div>
+
+        <div class="arrow">↓</div>
+
+        <div class="flow-step">
+            Servo Motors
+        </div>
+
+        <div class="arrow">↓</div>
+
+        <div class="flow-step">
+            Robotic Finger Movement
+        </div>
+
+    </div>
+
+    <!-- HARDWARE -->
+
+    <div class="card">
+
+        <h2>06 / Hardware Components</h2>
+
+        <div class="component-list">
+
+            <div>Arduino Nano</div>
+            <div>EMG V3 Sensor</div>
+            <div>Surface EMG Electrodes</div>
+            <div>HC-05 Bluetooth Module</div>
+            <div>5 × SG90 Servo Motors</div>
+            <div>LM2596 Buck Converter</div>
+            <div>Lithium-ion Batteries</div>
+            <div>Battery Management System</div>
+            <div>3D-Printed PLA Hand</div>
+            <div>Mechanical Tendon Cables</div>
+
+        </div>
+
+    </div>
+
+    <!-- VOICE COMMANDS -->
+
+    <div class="card">
+
+        <h2>07 / Voice Commands</h2>
+
+        <p>
+            The Bluetooth control interface supports
+            commands for hand opening, closing and
+            individual finger operation.
+        </p>
+
+        <div class="command-grid">
+
+            <div>OPEN</div>
+            <div>CLOSE</div>
+            <div>THUMB</div>
+            <div>INDEX</div>
+            <div>MIDDLE</div>
+            <div>RING</div>
+            <div>PINKY</div>
+
+        </div>
+
+        <p>
+            Voice recognition is performed by the
+            smartphone application. The HC-05 acts
+            as the wireless communication interface.
+        </p>
+
+    </div>
+
+    <!-- WORKING PRINCIPLE -->
+
+    <div class="card">
+
+        <h2>08 / Working Principle</h2>
+
+        <p>
+            In myoelectric operation, muscle activity
+            is detected by the EMG sensor and converted
+            into an analog signal.
+        </p>
+
+        <p>
+            The Arduino compares this signal with
+            a predefined threshold to determine the
+            required hand movement.
+        </p>
+
+        <p>
+            In voice-controlled operation, commands
+            received through Bluetooth are interpreted
+            by the Arduino.
+        </p>
+
+        <p>
+            The servo motors pull or release mechanical
+            tendon cables connected to the fingers,
+            producing the required movement.
+        </p>
+
+    </div>
+
+    <!-- RESULTS -->
+
+    <div class="card">
+
+        <h2>09 / Project Outcome</h2>
+
+        <ul>
+
+            <li>Functional robotic hand prototype.</li>
+
+            <li>EMG-based muscle control.</li>
+
+            <li>Bluetooth-based voice control.</li>
+
+            <li>Servo-driven finger movements.</li>
+
+            <li>Basic object gripping demonstration.</li>
+
+            <li>Integration of mechanical and electronic systems.</li>
+
+        </ul>
+
+        <p>
+            This project is an educational engineering
+            prototype and is not a clinically validated
+            medical device.
+        </p>
+
+    </div>
+
+    <!-- TECHNOLOGIES -->
+
+    <div class="card">
+
+        <h2>10 / Technologies Used</h2>
+
+        <div class="tags">
+
+            <span>Embedded C/C++</span>
+            <span>Arduino IDE</span>
+            <span>Analog Signal Processing</span>
+            <span>UART Communication</span>
+            <span>Bluetooth</span>
+            <span>PWM</span>
+            <span>Servo Control</span>
+            <span>3D Printing</span>
+
+        </div>
+
+    </div>
+
+    <!-- FUTURE SCOPE -->
+
+    <div class="card">
+
+        <h2>11 / Future Scope</h2>
+
+        <ul>
+
+            <li>AI-based muscle gesture recognition.</li>
+
+            <li>Force and pressure feedback.</li>
+
+            <li>Improved signal filtering.</li>
+
+            <li>Compact electronic circuit design.</li>
+
+            <li>Improved mechanical reliability.</li>
+
+        </ul>
+
+    </div>
+
+    <a href="index.html#projects" class="btn">
+        ← Explore Other Projects
+    </a>
+
+</main>
+
+<footer>
+    © 2026 Amalkrishna A M | Engineering Portfolio
+</footer>
+
+</body>
+</html>

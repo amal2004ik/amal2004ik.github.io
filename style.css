@@ -1204,3 +1204,56 @@ a:focus-visible {
     }
 
 }
+
+/* PROJECT CATEGORY HEADINGS */
+
+.project-category {
+    font-size: 25px;
+    color: #38bdf8;
+    margin-top: 40px;
+    margin-bottom: 25px;
+    padding-left: 15px;
+    border-left: 4px solid #38bdf8;
+}
+
+/* PROJECT ACTION BUTTONS */
+
+.project-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-top: 25px;
+}
+
+.project-demo,
+.project-source {
+    display: inline-block;
+    padding: 12px 20px;
+    border-radius: 8px;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+.project-demo {
+    background: #38bdf8;
+    color: #080d17;
+    border: 1px solid #38bdf8;
+}
+
+.project-source {
+    background: transparent;
+    color: #38bdf8;
+    border: 1px solid #38bdf8;
+}
+
+.project-demo:hover {
+    background: #7dd3fc;
+    transform: translateY(-3px);
+}
+
+.project-source:hover {
+    background: rgba(56, 189, 248, 0.1);
+    transform: translateY(-3px);
+}

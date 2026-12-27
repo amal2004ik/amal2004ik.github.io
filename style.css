@@ -1257,3 +1257,36 @@ a:focus-visible {
     background: rgba(56, 189, 248, 0.1);
     transform: translateY(-3px);
 }
+
+/* SMART MOTOR PROJECT */
+
+.motor-status {
+    color: #4ade80;
+    font-size: 13px;
+    font-weight: 600;
+}
+
+.motor-video {
+    width: 100%;
+    max-height: 500px;
+    border-radius: 12px;
+    background: #081624;
+    border: 1px solid #294359;
+}
+
+.motor-placeholder {
+    min-height: 220px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 25px;
+    border: 2px dashed #294359;
+    border-radius: 12px;
+    background: #081624;
+}
+
+.motor-placeholder h3 {
+    color: #52e0ff;
+}

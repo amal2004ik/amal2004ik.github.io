@@ -1,0 +1,403 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Smart Motor Protection | Amalkrishna A M</title>
+
+    <meta name="description"
+          content="ESP32-based smart motor protection and IoT monitoring system developed by Amalkrishna A M.">
+
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="icon" type="image/svg+xml" href="favicon.svg">
+
+</head>
+
+<body>
+
+    <nav>
+        <a href="index.html" class="logo">AK<span>.</span></a>
+
+        <a href="index.html#projects" class="btn outline">
+            ← Back to Projects
+        </a>
+    </nav>
+
+    <main class="detail-page">
+
+        <p class="label">INDEPENDENT HARDWARE PROJECT</p>
+
+        <h1>
+            Smart Motor Protection and
+            <span>Monitoring System.</span>
+        </h1>
+
+        <p class="motor-status">
+            ● Functional Prototype Developed
+        </p>
+
+        <p>
+            An intelligent ESP32-based motor monitoring
+            and protection system integrating embedded
+            electronics, electrical protection logic
+            and wireless IoT monitoring.
+        </p>
+
+        <div class="tags">
+            <span>ESP32</span>
+            <span>Embedded C++</span>
+            <span>IoT</span>
+            <span>Automation</span>
+            <span>Electrical Protection</span>
+        </div>
+
+        <!-- PROJECT OVERVIEW -->
+
+        <div class="card">
+
+            <h2>Project Overview</h2>
+
+            <p>
+                This project focuses on developing a smart
+                monitoring and protection system for a
+                12V DC motor.
+            </p>
+
+            <p>
+                The system monitors voltage, current and
+                motor temperature in real time. An ESP32
+                processes sensor readings and implements
+                automatic shutdown logic when abnormal
+                operating conditions are detected.
+            </p>
+
+            <p>
+                A wireless dashboard allows users to monitor
+                operating parameters through a smartphone
+                or computer without requiring an internet
+                connection.
+            </p>
+
+        </div>
+
+        <!-- KEY FEATURES -->
+
+        <div class="card">
+
+            <h2>Key Features</h2>
+
+            <ul>
+                <li>Real-time voltage monitoring</li>
+                <li>Motor current monitoring</li>
+                <li>Motor temperature monitoring</li>
+                <li>Overcurrent protection logic</li>
+                <li>Overvoltage and undervoltage protection logic</li>
+                <li>Overtemperature protection logic</li>
+                <li>Automatic relay-based shutdown</li>
+                <li>Live wireless monitoring dashboard</li>
+                <li>16×2 LCD display</li>
+                <li>LED status indicators</li>
+                <li>Audible fault alarm</li>
+                <li>Physical START, STOP and RESET controls</li>
+            </ul>
+
+        </div>
+
+        <!-- HARDWARE COMPONENTS -->
+
+        <div class="card">
+
+            <h2>Hardware Components</h2>
+
+            <div class="command-grid">
+
+                <div>ESP32</div>
+                <div>12V DC Motor</div>
+                <div>L298N</div>
+                <div>ACS712</div>
+                <div>DS18B20</div>
+                <div>Voltage Sensor</div>
+                <div>5V Relay</div>
+                <div>LM2596</div>
+                <div>16×2 LCD</div>
+                <div>Buzzer</div>
+                <div>LEDs</div>
+                <div>Push Buttons</div>
+                <div>2A Fuse</div>
+                <div>Level Converter</div>
+
+            </div>
+
+        </div>
+
+        <!-- WORKING PRINCIPLE -->
+
+        <div class="card">
+
+            <h2>System Architecture</h2>
+
+            <div class="flow-step">
+                12V DC Power Supply
+            </div>
+
+            <div class="arrow">↓</div>
+
+            <div class="flow-step">
+                Voltage, Current and Temperature Sensors
+            </div>
+
+            <div class="arrow">↓</div>
+
+            <div class="flow-step">
+                ESP32 Processing and Protection Logic
+            </div>
+
+            <div class="arrow">↓</div>
+
+            <div class="dual-flow">
+
+                <div class="flow-step">
+                    LCD Display and IoT Dashboard
+                </div>
+
+                <div class="flow-step">
+                    Relay and Motor Driver Control
+                </div>
+
+            </div>
+
+            <div class="arrow">↓</div>
+
+            <div class="flow-step">
+                Motor Operation and Fault Shutdown
+            </div>
+
+            <p>
+                Functional overview of the monitoring
+                and protection system.
+            </p>
+
+        </div>
+
+        <!-- DEVELOPMENT PHOTO -->
+
+        <div class="card">
+
+            <h2>Hardware Development</h2>
+
+            <img src="smart-motor-development.jpeg"
+     class="project-image"
+     alt="Actual hardware development prototype"
+     loading="lazy">
+
+            <p>
+                Initial hardware integration and functional
+                testing of the ESP32-based motor monitoring
+                and protection system.
+            </p>
+
+            <p>
+                This photograph documents the development
+                stage before professional hardware assembly
+                and wiring optimization.
+            </p>
+
+        </div>
+
+        <!-- DEMONSTRATION VIDEO -->
+
+        <!-- DEMONSTRATION VIDEO -->
+
+<div class="card">
+
+    <h2>Working Demonstration</h2>
+
+    <video class="motor-video"
+           controls
+           playsinline
+           preload="metadata">
+
+        <source src="smart-motor-demo.mp4"
+                type="video/mp4">
+
+        Your browser does not support video playback.
+
+    </video>
+
+    <p>
+        Real-time working demonstration of the
+        ESP32-based Smart Motor Protection and
+        Monitoring System during prototype development.
+    </p>
+
+</div>
+
+        <!-- IOT DASHBOARD -->
+
+        <div class="card">
+
+            <h2>Live IoT Monitoring Dashboard</h2>
+
+            <p>
+                A responsive web dashboard hosted directly
+                on the ESP32 provides live monitoring of
+                electrical parameters, motor status and
+                fault conditions.
+            </p>
+
+           <img src="smart-motor-dashboard.png"
+     class="project-image"
+     alt="Smart Motor Live IoT Dashboard"
+     loading="lazy">
+
+<p>
+    Actual ESP32-hosted IoT dashboard displaying
+    motor parameters, operating status and
+    protection information in real time.
+</p>
+
+            <div class="tags">
+                <span>HTML</span>
+                <span>CSS</span>
+                <span>JavaScript</span>
+                <span>ESP32 Web Server</span>
+                <span>Wi-Fi</span>
+            </div>
+
+        </div>
+
+        <!-- PROJECT PROGRESS -->
+
+        <div class="card">
+
+            <h2>Development Progress</h2>
+
+            <p class="motor-status">
+                ✓ Hardware circuit integration
+            </p>
+
+            <p class="motor-status">
+                ✓ Embedded system programming
+            </p>
+
+            <p class="motor-status">
+                ✓ Sensor monitoring
+            </p>
+
+            <p class="motor-status">
+                ✓ Motor control implementation
+            </p>
+
+            <p class="motor-status">
+                ✓ Automatic protection logic
+            </p>
+
+            <p class="motor-status">
+                ✓ LCD display integration
+            </p>
+
+            <p class="motor-status">
+                ✓ Wireless IoT dashboard
+            </p>
+
+            <p style="color: #fbbf24;">
+                ◷ RPM monitoring integration
+            </p>
+
+            <p style="color: #fbbf24;">
+                ◷ Sensor calibration and protection validation
+            </p>
+
+            <p style="color: #fbbf24;">
+                ◷ Final hardware assembly
+            </p>
+
+        </div>
+
+        <!-- FINAL PROTOTYPE -->
+
+        <div class="card">
+
+            <h2>Final Hardware Prototype</h2>
+
+            <div class="motor-placeholder">
+
+                <h3>Hardware Refinement in Progress</h3>
+
+                <p>
+                    Professional hardware assembly,
+                    component mounting and wiring
+                    optimization are planned for the
+                    next development stage.
+                </p>
+
+                <p>
+                    Final prototype photographs coming soon.
+                </p>
+
+            </div>
+
+        </div>
+
+        <!-- APPLICATIONS -->
+
+        <div class="card">
+
+            <h2>Potential Applications</h2>
+
+            <ul>
+                <li>Industrial motor monitoring</li>
+                <li>Marine electrical monitoring</li>
+                <li>Electrical equipment protection</li>
+                <li>Industrial automation</li>
+                <li>IoT-based condition monitoring</li>
+                <li>Educational motor protection systems</li>
+            </ul>
+
+            <p>
+                This is an educational low-voltage prototype.
+                Industrial deployment would require additional
+                engineering, testing and safety certification.
+            </p>
+
+        </div>
+
+        <!-- LEARNING OUTCOMES -->
+
+        <div class="card">
+
+            <h2>Learning Outcomes</h2>
+
+            <ul>
+                <li>Embedded systems development</li>
+                <li>Electrical sensor interfacing</li>
+                <li>DC motor control techniques</li>
+                <li>Relay-based protection systems</li>
+                <li>Hardware troubleshooting</li>
+                <li>Wi-Fi communication</li>
+                <li>Real-time web dashboard development</li>
+                <li>Hardware and software integration</li>
+            </ul>
+
+        </div>
+
+        <a href="index.html#projects" class="btn outline">
+            ← Back to Projects
+        </a>
+
+    </main>
+
+    <footer>
+        © 2026 Amalkrishna A M | Engineering the Future
+    </footer>
+
+</body>
+
+</html>
